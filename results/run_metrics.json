@@ -1,0 +1,8 @@
+{
+  "records_read": 344,
+  "records_rejected": 2,
+  "records_written": 342,
+  "summary_rows": 5,
+  "db_load": "skipped",
+  "elapsed_seconds": 0.008
+}

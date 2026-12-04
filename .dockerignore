@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Git
+.git
+.gitignore
+
+# Python
+**/__pycache__
+**/*.pyc
+.pytest_cache
+
+# Virtual environments
+.venv
+venv
+
+# Local output and editor files
+results
+**/.DS_Store
+.vscode
+.idea
