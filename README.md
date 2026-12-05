@@ -3,7 +3,7 @@ Repo for ETL DS2022 Project 2
 
 # Penguins ETL
 
-Cleans the Palmer Penguins CSV, converts body mass to kilograms, and
+Goal: Cleans the Palmer Penguins CSV, converts body mass to kilograms, and
 averages mass by species and island.
 
 ## Run without building (no account needed)
@@ -24,6 +24,7 @@ python -m pytest -v
 ```
 
 ## Output
+In MONGODB or
 Saved to `results/`:
 - `penguins_clean.csv`
 - `mass_by_species_island.csv`
@@ -36,6 +37,9 @@ Adelie,Dream,56,3.688
 Adelie,Torgersen,51,3.706
 Chinstrap,Dream,68,3.733
 Gentoo,Biscoe,123,5.076
+
+## Data Credits
+Palmer Penguins Dataset at `https://allisonhorst.github.io/palmerpenguins/`
 
 
 ## Evidence
